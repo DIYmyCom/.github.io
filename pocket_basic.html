@@ -214,7 +214,8 @@
 													&nbsp;&nbsp; 10 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; DI0<br />
 													&nbsp;&nbsp; 11から14 &nbsp;&nbsp;&nbsp;&nbsp; AI4からAI7<br /><br />
 													ただし、この命令で指定できるピン番号は 0から9 である。<br />
-													また、ピン番号4と7はplayと共用のため、playを使うプログラムでは利用できない。（エラーにならないが動作しない）<br />
+													また、ピン番号4と7はplayと共用のため、playを1度使うとその後は利用できない。（エラーにならないが動作しない）<br />
+													マイコンの電源を切って、再起動すると復帰する。
 								<tr><td>led</td><td>led 式</td><td>〇</td><td>×</td><td>×</td> <td>
 													式の値に従ってLEDを点灯/消灯させる。（式が０の時消灯、式が０以外の時点灯）<br />
 								</table>
@@ -298,6 +299,7 @@
 													ピン番号は、out命令を参照。
 													ただし、この命令で指定できるピン番号は 0から7および10から14 である。<br />
 													また、ピン番号4と7はplayと共用のため、playを使うプログラムでは利用できない。（エラーにならないが動作しない）<br />
+													マイコンの電源を切って、再起動すると復帰する。
 										</td> </tr>
 									<tr><td>inAn(p)</td><td>〇</td><td>×</td><td>×</td>
 										<td>
